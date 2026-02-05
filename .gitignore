@@ -1,0 +1,9 @@
+/authentication/authentication/settings.py
+/authentication/db.sqlite3
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.pot
+*.pyc
